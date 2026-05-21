@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: blue;
+    height: 50px;
+    top: 0;
+    position: sticky;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+.inner ul{
+    flex-direction: column;
+}
+.inner{
+    background-color: green;
+    position: absolute;
+    left: 0;
+    width: 200px;
+    display: none;
+}
+.parent{
+    position: relative;
+}
+.parent:hover .inner{
+    display: block;
+}
+.inner2{
+    background-color: brown;
+    position: absolute;
+    width: 200px;
+    top: 50px;
+    left: 100%;
+    display: none;
+}
+.parent2{
+    position: relative;
+}
+.parent2:hover .inner2{
+    display: block;
+    
+}
